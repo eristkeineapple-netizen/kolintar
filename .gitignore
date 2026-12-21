@@ -1,9 +1,6 @@
 # Gradle
 .gradle/
 build/
-!gradle/wrapper/gradle-wrapper.jar
-!gradle/wrapper/gradle-wrapper.properties
-gradle/wrapper/gradle-wrapper.jar
 
 # Loom / Fabric
 .loom-cache/
@@ -11,8 +8,6 @@ run/
 
 # Java
 *.class
-*.jar
-!.mvn/
 *.log
 *.tmp
 

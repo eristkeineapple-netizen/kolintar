@@ -1,0 +1,90 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.demon.idle": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"rotation": [
+						{"offset": 0, "rotation": [2.5, 0, 0]},
+						{"offset": 15, "rotation": [0, 0, 0]},
+						{"offset": 30, "rotation": [2.5, 0, 0]}
+					]
+				},
+				"head": {
+					"rotation": [
+						{"offset": 0, "rotation": [0, -8, 0]},
+						{"offset": 15, "rotation": [0, 8, 0]},
+						{"offset": 30, "rotation": [0, -8, 0]}
+					]
+				},
+				"arm_left": {
+					"rotation": [
+						{"offset": 0, "rotation": [10, 0, -8]},
+						{"offset": 15, "rotation": [0, 0, -8]},
+						{"offset": 30, "rotation": [10, 0, -8]}
+					]
+				},
+				"arm_right": {
+					"rotation": [
+						{"offset": 0, "rotation": [10, 0, 8]},
+						{"offset": 15, "rotation": [0, 0, 8]},
+						{"offset": 30, "rotation": [10, 0, 8]}
+					]
+				}
+			}
+		},
+		"animation.demon.walk": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"position": [
+						{"offset": 0, "position": [0, 0, 0]},
+						{"offset": 4, "position": [0, 0.25, 0]},
+						{"offset": 8, "position": [0, 0, 0]}
+					]
+				},
+				"arm_left": {
+					"rotation": [
+						{"offset": 0, "rotation": [20, 0, 0]},
+						{"offset": 4, "rotation": [-20, 0, 0]},
+						{"offset": 8, "rotation": [20, 0, 0]}
+					]
+				},
+				"arm_right": {
+					"rotation": [
+						{"offset": 0, "rotation": [-20, 0, 0]},
+						{"offset": 4, "rotation": [20, 0, 0]},
+						{"offset": 8, "rotation": [-20, 0, 0]}
+					]
+				}
+			}
+		},
+		"animation.demon.attack": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"rotation": [
+						{"offset": 0, "rotation": [0, 0, 0]},
+						{"offset": 3, "rotation": [-20, 0, 0]},
+						{"offset": 8, "rotation": [0, 0, 0]}
+					]
+				},
+				"arm_left": {
+					"rotation": [
+						{"offset": 0, "rotation": [0, 0, 0]},
+						{"offset": 3, "rotation": [-100, 0, 0]},
+						{"offset": 8, "rotation": [0, 0, 0]}
+					]
+				},
+				"arm_right": {
+					"rotation": [
+						{"offset": 0, "rotation": [0, 0, 0]},
+						{"offset": 3, "rotation": [-100, 0, 0]},
+						{"offset": 8, "rotation": [0, 0, 0]}
+					]
+				}
+			}
+		}
+	}
+}

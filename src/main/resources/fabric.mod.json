@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "kolintar",
+	"version": "${version}",
+	"name": "Kolintar",
+	"description": "Horror mod: restless spirits, jump scares and dread ambience.",
+	"authors": [
+		"eristkeineapple-netizen"
+	],
+	"contact": {
+		"sources": "https://github.com/eristkeineapple-netizen/kolintar"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.eristkeineapple.kolintar.KolintarMod"
+		],
+		"client": [
+			"net.eristkeineapple.kolintar.KolintarModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"geckolib": "*"
+	}
+}
